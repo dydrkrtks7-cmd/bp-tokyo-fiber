@@ -59,6 +59,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>
   <meta property="og:title" content="글 목록 (1/4) · 구글 초고속 광인덱싱 최적화 솔루션">
   <meta property="og:description" content="구글 초고속 광인덱싱 최적화 솔루션에 올라온 글 목록입니다.">
@@ -73,8 +74,12 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
     <main>
       <h1>글 목록</h1>
       <p>전체 61개 · 1/4 페이지</p>
-      <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">사이트 소개</a></nav>
+      <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">사이트 소개</a><a href="blog-1.html">구글 인덱싱 속도 초고속 광회선 대역폭 최적화 가이드</a><a href="blog-2.html">구글 인덱싱 속도 향상을 위한광회선 대역폭 비교 선택법</a><a href="blog-3.html">최신 트렌드: 구글 인덱싱의 미래</a></nav>
       <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/field_note-002-1eeoeun.html">광인덱싱 정비를 받았다면, 제출과 수용을 같은 완료로 세지 않기</a>
+        <p class="post-item__summary">광속 인덱싱 인프라 세팅 이후 자주 범하는 API 송신 성공과 실제 색인 수용의 혼동을 바로잡고, 단계별 크롤링 추적 핵심 지표를 표와 함께 상세히 분석합니다.</p>
+      </li>
       <li class="post-item">
         <a class="post-item__link" href="post1.html">구글 검색엔진 크롤링 가속화: 초고속 광회선 대역폭의 핵심적 역할 분석</a>
         <p class="post-item__summary">구글 검색 엔진은 구글봇이라는 크롤러를 통해 웹상의 정보를 수집한다. 이 크롤러는 웹 서버에 접속하여 페이지 내용을 가져온다. 수십억 개에 달하는 웹 페이지를 끊임없이 탐색하고 분석하는 방대한 작업</p>
@@ -90,10 +95,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <li class="post-item">
         <a class="post-item__link" href="posts/field_note-001-1t9oq1l.html">홍대 힙스터 상권의 몰락과 원가 구조 분석: 광대역 데이터 전송 효율의 관점에서 바라본 생존 방정식</a>
         <p class="post-item__summary">홍대 삼거리포차 인근 지하 1층, 테이블에 놓인 버터갈릭 감자튀김의 원가는 정확히 840원이었다. 흔히 홍대 상권의 폐업 원인을 임대료 상승이나 유행 변화로 돌리지만, 이는 손익계산서의 표면만 보는</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/field_note-002-1eeoeun.html">광인덱싱 정비를 받았다면, 제출과 수용을 같은 완료로 세지 않기</a>
-        <p class="post-item__summary">광속 인덱싱 인프라 세팅 이후 자주 범하는 API 송신 성공과 실제 색인 수용의 혼동을 바로잡고, 단계별 크롤링 추적 핵심 지표를 표와 함께 상세히 분석합니다.</p>
       </li>
       <li class="post-item">
         <a class="post-item__link" href="posts/field_note-002-1iadwwd.html">구글 검색 엔진 크롤러의 효율적인 리소스 할당을 위한 응답 헤더 최적화</a>

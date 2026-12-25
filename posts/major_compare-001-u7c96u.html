@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="초고속 광회선 깔았는데 구글 색인이 안 빨라지는 이유 — 대역폭과 인덱싱은 아예 다른 문제다">
   <meta property="og:description" content="서버 광회선 대역폭 확장이 구글 색인 속도에 직접 영향을 미치지 않는 이유를 설명하고, 크롤 용량과 크롤 수요, 랜더링·색인 파이프라인의 실제 병목 진단법을 정리합니다.">
   <meta property="og:type" content="website">

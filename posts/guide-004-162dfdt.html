@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="대역폭 10배 늘려도 크롤 속도 안 변하는 이유">
   <meta property="og:description" content="작년 여름, 한 클라이언트가 1Gbps에서 10Gbps로 광회선을 교체했다. 서버 TTFB는 12ms에서 3.8ms로 떨어졌는데, 구글 서치콘솔의 일일 크롤 페이지 수는 기존 대비 11% 상승에 그쳤다. 10배 대역폭에 11% 개선이라니. ROI가 말이 안 된다.">
   <meta property="og:type" content="website">

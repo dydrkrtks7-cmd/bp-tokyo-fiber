@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hikari-fiber.store/sitemap.xml
-Sitemap: https://hikari-fiber.store/sitemap-pages.xml
 Sitemap: https://hikari-fiber.store/sitemap-index.xml
+
+Sitemap: https://hikari-fiber.store/sitemap-pages.xml

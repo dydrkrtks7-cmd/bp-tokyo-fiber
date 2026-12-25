@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록">
   <meta property="og:description" content="광회선 대역폭 문제와 서버 응답 품질, 사이트맵 규격 초과, 리다이렉트 체인을 구분하여 구글봇 크롤링 및 색인 속도를 진단하고 개선한 실전 점검 사례입니다.">
   <meta property="og:type" content="website">

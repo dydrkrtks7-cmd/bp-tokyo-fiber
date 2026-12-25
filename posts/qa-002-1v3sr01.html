@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="구글 초고속 크롤·광인덱싱을 위한 Hikari Fiber 활용 안내">
   <meta property="og:description" content="신규 페이지가 검색 결과에 반영되기까지 걸리는 시간은 크롤링 효율과 직결됩니다. 기존 방식대로라면 여러 차례 페치 페이즈를 거쳐야 안정적인 인덱싱 상태에 도달하는데, 이 대기 구간을 줄여보려는 운영자가 늘어나고 있습니다.">
   <meta property="og:type" content="website">

@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="구글 초고속 광인덱싱, TOKYO HIKARI FIBER로 한 단계 위로">
   <meta property="og:description" content="광인덱싱(Optical Indexing)은 대규모 페이지를 광케이블 기반의 초고속 회선으로 읽어 들여, 구글의 크롤링·인덱싱 파이프라인에 가장 빠르게 반영하도록 설계된 가속화 방식이다.">
   <meta property="og:type" content="website">

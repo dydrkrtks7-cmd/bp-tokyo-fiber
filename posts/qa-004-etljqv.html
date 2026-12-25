@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="QoS 프리셋이 구글봇을 느리게 하는 이유">
   <meta property="og:description" content="구글 서치 콘솔의 평균 응답 시간 그래프가 2023년 11월 둘째 주부터 수직 상승하기 시작했다. 62ms였던 수치가 240ms로 뛰었다. 서버 스펙을 올리지도 않았고, CDN 설정을 바꾸지도 않았다.">
   <meta property="og:type" content="website">

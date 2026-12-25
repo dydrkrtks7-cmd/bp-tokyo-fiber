@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="구글 봇을 부리는 서버 대역폭 효율화의 기술">
   <meta property="og:description" content="사이트를 운영하면서 구글 로봇이 내 글을 왜 이렇게 늦게 긁어가는지 답답했던 적이 한두 번이 아닐 것이다. 보통 인덱싱이 느린 이유는 서버의 대역폭 설정이 구글의 크롤링 패턴을 전혀 고려하지 않고 있기 때문이다.">
   <meta property="og:type" content="website">

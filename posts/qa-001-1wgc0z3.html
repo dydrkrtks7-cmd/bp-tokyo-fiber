@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="TOKYO HIKARI FIBER로 구현하는 구글 초고속 광인덱싱 최적화">
   <meta property="og:description" content="구글 검색 엔진은 매일 수십억 개의 페이지를 새로 수집하며, 그중 어떤 사이트를 빠르게 노출할지는 크롤링 효율에 따라 결정된다. 일반적인 크롤러는 페이지 링크를 따라 순차적으로 이동하기 때문에 대규모 사이트일수록 색인까지 상당한 시간이 걸린다.">
   <meta property="og:type" content="website">
