@@ -3,13 +3,13 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>구글 초고속 광인덱싱 최적화 솔루션 — TOKYO HIKARI FIBER</title>
- <meta name="description" content="검색 봇의 렌더링 병목을 줄이는 리소스 경량화와 사이트맵·API 제출 프로토콜 정비로 신규 페이지의 크롤 접근성과 수용 관측을 지원합니다.">
+ <title>구글 색인은 얼마나 걸릴까? URL 검사에서 확인할 3단계</title>
+ <meta name="description" content="Google의 재크롤링은 며칠에서 몇 주까지 걸릴 수 있습니다. 제출 시각과 마지막 크롤 시각을 비교하고, Google이 선택한 대표 URL과 색인 상태를 확인하세요.">
  <link rel="canonical" href="https://hikari-fiber.store/">
  
  <!-- Open Graph -->
- <meta property="og:title" content="구글 초고속 광인덱싱 최적화 솔루션 — TOKYO HIKARI FIBER">
- <meta property="og:description" content="검색 봇의 렌더링 병목을 줄이는 리소스 경량화와 사이트맵·API 제출 프로토콜 정비로 신규 페이지의 크롤 접근성과 수용 관측을 지원합니다.">
+ <meta property="og:title" content="구글 색인은 얼마나 걸릴까? URL 검사에서 확인할 3단계">
+ <meta property="og:description" content="Google의 재크롤링은 며칠에서 몇 주까지 걸릴 수 있습니다. 제출 시각과 마지막 크롤 시각을 비교하고, Google이 선택한 대표 URL과 색인 상태를 확인하세요.">
  <meta property="og:url" content="https://hikari-fiber.store/">
  <meta property="og:type" content="website">
  
@@ -321,6 +321,25 @@
  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
  nav { display: none; }
  }
+ header { position: static; padding: 16px 0; }
+ .hero { padding: 40px 0; }
+ .hero-meta { margin-top: 0; }
+ .hero-desc { font-size: 1rem; font-weight: 400; }
+ h1 { line-height: 1.3; word-break: keep-all; }
+ h1 span { color: var(--accent-indigo); }
+ .section { padding: 36px 0; }
+ main p { margin: 1em 0; }
+ main a:not(.btn-minimal) { color: var(--accent-indigo); text-underline-offset: .2em; }
+ .process-table { margin: 1rem 0; table-layout: fixed; }
+ .process-table th:first-child { width: 25%; }
+ .process-table td { font-size: 1rem; padding-right: .5em; }
+ main { overflow-wrap: anywhere; }
+ @media (max-width: 768px) {
+ .container { padding: 0 20px; }
+ .nav-wrap { flex-wrap: wrap; gap: 12px; }
+ nav { display: flex; gap: 16px; }
+ .price-box { padding: 20px; }
+ }
  </style>
  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="twitter:title" content="구글 초고속 광인덱싱 최적화 솔루션 — TOKYO HIKARI FIBER">
@@ -343,9 +362,9 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <div class="container nav-wrap">
  <a href="/" class="logo">TOKYO HIKARI FIBER</a>
  <nav>
- <a href="#vitals">Vitals</a>
- <a href="#fiber-optics">Fiber Optics</a>
- <a href="#plans">Broadband Plans</a>
+ <a href="#vitals">검사 순서</a>
+ <a href="#fiber-optics">실시간 테스트</a>
+ <a href="#plans">비용</a>
  </nav>
  </div>
  </header>
@@ -353,11 +372,9 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <main>
  <div class="container">
  <section class="hero">
- <div class="swiss-code">Throughput &amp; Crawl Diagnostics</div>
- <h1>초고속 광대역<br><span>인덱싱 회선</span> 최적화.</h1>
- 
+ <h1>구글 색인은<br><span>얼마나 걸릴까요?</span></h1>
  <div class="hero-meta">
- <p class="hero-desc">구글 봇의 수집과 브라우저의 표시 과정에서 생기는 병목을 확인하기 위해, 불필요한 미사용 리소스를 정리하고 사이트맵과 색인 신호 프로토콜을 정렬하는 광회선 비유의 SEO 인프라 정비 솔루션입니다. 전송 접수와 실제 검색엔진 수용 관측을 명확히 분리하여 체계적인 리소스 개선과 인덱싱 추적 산출물을 제공합니다.</p>
+ <p class="hero-desc">Google은 재크롤링에 며칠에서 몇 주가 걸릴 수 있다고 안내합니다. 색인 완료 기한은 따로 정해져 있지 않습니다. 같은 주소를 거듭 제출해도 크롤링은 빨라지지 않습니다. <a href="https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=ko">Google 재크롤링 안내</a></p>
  <div>
  <a href="https://pbn-builder.xyz/?utm_source=tokyo-fiber&amp;utm_medium=tier2_referral&amp;utm_campaign=크롤 가속화 안내-marketing" class="btn-minimal">대표 사이트에서 문의</a>
  </div>
@@ -367,62 +384,29 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 
  <section class="section dark" id="vitals">
  <div class="container">
- <h2>Fiber Network Vitals</h2>
- <p style="color: var(--text-slate); font-weight: 300;">실시간 수치 통제가 아닌 리소스 정비·프로토콜 제출·Google 수용 관측 4단계 점검 체계</p>
- 
- <div class="grid-vitals">
- <div class="vital-box">
- <div class="vital-num">01. 리소스</div>
- <div class="vital-title">DOM &amp; Asset Suture</div>
- </div>
- <div class="vital-box">
- <div class="vital-num">02. 프로토콜</div>
- <div class="vital-title">Sitemap &amp; IndexNow</div>
- </div>
- <div class="vital-box">
- <div class="vital-num">03. 정본 검증</div>
- <div class="vital-title">Canonical &amp; Inspection</div>
- </div>
- <div class="vital-box">
- <div class="vital-num">04. 수용 추적</div>
- <div class="vital-title">GSC Indexing Log</div>
- </div>
- </div>
- </div>
- </section>
-
- <section class="section" id="fiber-optics">
- <div class="container">
- <h2>Broadband Protocols</h2>
+ <h2>URL 검사에서 확인할 3단계</h2>
+ <p>오전에 글을 고쳤는데 오후에도 검색 결과에 예전 내용이 보인다면, 먼저 수정 시각과 URL 검사의 마지막 크롤 시각을 같은 시간대로 맞춰 보세요.</p>
  <table class="process-table">
- <thead>
- <tr>
- <th style="width: 30%;">Line ID</th>
- <th style="width: 70%;">Surgical Description</th>
- </tr>
- </thead>
+ <thead><tr><th scope="col">확인 단계</th><th scope="col">기록할 내용</th></tr></thead>
  <tbody>
- <tr>
- <td class="process-title">HIKARI - 01 / Core Suture</td>
- <td class="process-desc">사용하지 않는 CSS/JS와 렌더링을 막는 리소스를 확인하되 메뉴·본문 표시에 필요한 코드는 유지합니다. 같은 URL의 응답과 화면 동작을 정비 전후에 대조하고, 크롤 요청 수나 Google 저장본의 변화는 별도로 관측합니다. 화면이 빨라졌다는 이유만으로 크롤 예산이 늘거나 색인이 완료됐다고 판정하지 않습니다.</td>
- </tr>
- <tr>
- <td class="process-title">HIKARI - 02 / API Infusion</td>
- <td class="process-desc">IndexNow 등 검색엔진 지원 프로토콜 연동 및 사이트맵 갱신을 통해 정규 크롤러에 신규 URL 적격 발행 신호를 전송합니다. API 송신은 요청 접수 단계이며 강제 색인 제어가 아닙니다.</td>
- </tr>
- <tr>
- <td class="process-title">HIKARI - 03 / EEAT Routing</td>
- <td class="process-desc">페이지 주제와 발행 주체를 명확히 설명하는 JSON-LD 구조화 마크업을 정비하고, Search Console 검사 데이터를 기준으로 Google의 실제 크롤 시각과 정본 채택 여부를 관측합니다.</td>
- </tr>
+ <tr><td class="process-title">제출</td><td>사이트맵을 제출한 시각과 해당 글의 주소를 적습니다. 접수 기록만으로는 그 글을 읽었는지 알 수 없습니다.</td></tr>
+ <tr><td class="process-title">크롤링</td><td>마지막 크롤이 수정 전이면 검사 결과에 이전 버전이 남아 있을 수 있습니다. 수정 후에 방문했다면 가져오기 결과와 읽은 본문을 확인합니다.</td></tr>
+ <tr><td class="process-title">색인</td><td>페이지 색인 생성 상태와 Google이 선택한 대표 URL을 확인합니다. 다른 주소가 선택됐다면 두 페이지의 본문과 내부 링크를 비교하세요.</td></tr>
  </tbody>
  </table>
- <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-slate); line-height: 1.6;">※ 전송 신호 접수와 검색엔진 색인 수용의 구체적인 단계 구분 및 서치콘솔 로그 대조 방법은 <a href="posts/field_note-002-1eeoeun.html" style="color: inherit; text-decoration: underline; font-weight: 600;">제출과 수용 구분 가이드 분석 기록</a>에서 상세히 확인할 수 있습니다.</p>
+ <p><a href="/posts/field_note-002-1eeoeun.html">제출부터 색인까지 URL별로 기록하는 예</a></p>
  </div>
  </section>
-
+ <section class="section" id="fiber-optics">
+ <div class="container">
+ <h2>실시간 테스트는 통과했는데 미색인이라면?</h2>
+ <p>실시간 테스트는 현재 페이지를 가져올 수 있는지 보여 줍니다. Google이 어떤 주소를 대표로 선택할지는 이 결과에서 알 수 없습니다. URL 검사에서 저장된 결과로 돌아가 색인 상태를 읽으세요.</p>
+ <p>현재 페이지의 본문이 보이지 않으면 테스트된 페이지의 HTML과 스크린샷을 확인합니다. 화면에서 빠진 문장을 찾아 해당 문장을 표시하는 스크립트가 차단됐는지 살펴보세요. <a href="https://support.google.com/webmasters/answer/9012289?hl=ko">Search Console URL 검사 안내</a></p>
+ </div>
+ </section>
  <section class="section dark" id="plans">
  <div class="container">
- <h2>Broadband Core Budget</h2>
+ <h2>점검 비용과 관측 기간</h2><p>30일과 120일은 관측 기간입니다. <a href="/about.html">서비스 소개</a></p>
  <div class="price-grid">
  <div class="price-box">
  <div class="price-header">
@@ -430,12 +414,12 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <div class="price-val">₩490,000</div>
  </div>
  <ul class="price-list">
- <li>표준 색인 신호(IndexNow/사이트맵) 연동</li>
+ <li>사이트맵 갱신과 제출 기록 확인</li>
  <li>Robots.txt 및 Sitemap.xml 구조 정렬</li>
  <li>30일 리소스 전송 및 색인 현황 모니터링</li>
  <li>IndexNow 지원 검색엔진 갱신 통지 연동</li>
  </ul>
- <a href="https://pbn-builder.xyz/?utm_source=tokyo-fiber&amp;utm_medium=tier2_referral&amp;utm_campaign=크롤 가속화 안내-marketing" class="btn-minimal">일반 전용선 신청</a>
+ <a href="https://pbn-builder.xyz/?utm_source=tokyo-fiber&amp;utm_medium=tier2_referral&amp;utm_campaign=크롤 가속화 안내-marketing" class="btn-minimal">일반형 문의</a>
  </div>
  <div class="price-box premium">
  <div class="price-header">
@@ -448,77 +432,17 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <li>구글 서치콘솔 색인 수용 및 정본 상태 120일 관측 케어</li>
  <li>24시간 긴급 인덱싱 백업·상태 모니터링 체계</li>
  </ul>
- <a href="https://pbn-builder.xyz/?utm_source=tokyo-fiber&amp;utm_medium=tier2_referral&amp;utm_campaign=크롤 가속화 안내-marketing" class="btn-minimal" style="background: var(--text-main); color: var(--bg-white);">VIP 전용선 신청</a>
+ <a href="https://pbn-builder.xyz/?utm_source=tokyo-fiber&amp;utm_medium=tier2_referral&amp;utm_campaign=크롤 가속화 안내-marketing" class="btn-minimal" style="background: var(--text-main); color: var(--bg-white);">VIP 문의</a>
  </div>
  </div>
  </div>
  </section>
- <section style="max-width:1100px;margin:0 auto;padding:32px 20px"><h2>인덱싱이 느린 원인은 어떤 순서로 확인하나요?</h2><p>먼저 사이트맵과 내부 링크로 봇이 페이지에 닿을 수 있는지 확인하고, 그다음 렌더링을 막는 리소스와 대표 URL 신호가 본문과 일치하는지 보세요. 제출 신호를 보낸 것과 검색엔진이 실제로 크롤·수용한 것은 나눠서 관측해야 합니다. 구분 방법은 <a href="posts/qa-005-1anwiso.html">제출과 수용 구분 가이드</a>에서 이어 확인할 수 있습니다.</p><table><thead><tr><th>확인 항목</th><th>확인 기준</th></tr></thead><tbody><tr><td>도달 경로</td><td>사이트맵·내부 링크로 봇 접근 가능 여부</td></tr><tr><td>렌더링</td><td>본문 표시에 필요한 리소스가 막히지 않는지</td></tr><tr><td>대표 URL</td><td>canonical 신호와 본문·내부 링크 일치 여부</td></tr><tr><td>수용 관측</td><td>제출 접수와 실제 크롤·색인을 분리해 기록</td></tr></tbody></table></section>
-</main>
-
- 
-
-
-
-
-
-
-
-
-
-
-<section class="xtaerns" aria-label="최신 글 피드" style="padding:60px 20px;border-top:1px solid rgba(128,128,128,.18);border-bottom:1px solid rgba(128,128,128,.18)">
- <div style="max-width:1100px;margin:0 auto">
- <h3 style="font-size:1.5rem;font-weight:800;color:inherit;text-align:center;margin-bottom:32px;letter-spacing:-0.025em">최신 관련 포스트</h3>
- <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
- 
- <article data-rpc="1" class="xtaernc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-09">2026-06-09</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">Created Title</h4>
- 
-</article>
- 
- <article data-rpc="1" class="xtaernc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-09">2026-06-09</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">Creative Title</h4>
- 
-</article>
- <article data-rpc="1" class="xtaernc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-09">2026-06-09</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">300 만 원 키보드 고철화 사례, Cherry MX 독일 로트 오버레이와 데이터 입력 왜곡</h4>
- 
-</article>
- <article data-rpc="1" class="xtaernc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
- <div>
- <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:0.8rem;opacity:.6">
- <span>REVIEW</span>
- <time datetime="2026-06-09">2026-06-09</time>
- </div>
- <h4 style="font-size:1.1rem;font-weight:700;color:inherit;margin-bottom:8px;line-height:1.4">구글 초고속 광인덱싱이란?</h4>
- <p style="font-size:0.875rem;opacity:.8;line-height:1.6;margin-bottom:16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis">구글 초고속 광인덱싱은 웹페이지가 구글 검색결과에 신속하게 반영되도록 돕는 색인 처리 방식입니다. 일반적인 크롤링보다 짧은 주기로 페이지가 다시 방문되어 있고, 새로운 콘텐츠가 노출되어도 비교적 빠르게 반영될 수 있습니다. 이를 활용하면 신제품 안내, 공지사항, 이벤트 페이지 등 시의성이 중요한 정보를 사용자에게 보다 빠르게 전달할 수 있습니다.</p>
- </div>
- <a href="posts/qa-005-1anwiso.html" style="align-self:flex-start;text-decoration:none;color:inherit;opacity:.85;font-size:0.9rem;font-weight:600;transition:opacity 0.2s" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='.85'">구글 초고속 광인덱싱 최적화 솔루션 안내</a>
- </article>
- </div>
- </div>
-</section>
+ </main>
 <footer>
  <div class="container footer-grid">
  <div>
  <p style="font-weight: 900; font-size: 0.85rem; margin-bottom: 10px;">TOKYO HIKARI FIBER LAB</p>
- <p style="color: var(--text-slate); font-size: 0.78rem;">도쿄 히카리 파이버 — 검색 크롤 가속 및 광인덱싱 설계 시스템. 본 페이지는 SEO 은유 가상 포스트입니다.</p>
+ <p style="color: var(--text-slate); font-size: 0.78rem;">도쿄 히카리 파이버 — URL별 크롤링과 색인 상태 점검. 본 페이지는 SEO 은유 가상 포스트입니다.</p>
  </div>
  <div>
  <div class="footer-links" style="margin-bottom: 15px;">
@@ -528,7 +452,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <p style="color: var(--text-slate); font-size: 0.72rem;">© 2026 Tokyo Hikari Fiber. All rights reserved.</p>
  </div>
  </div>
- </footer></div></div></div>
+ </footer>
 
 </body>
 </html>
