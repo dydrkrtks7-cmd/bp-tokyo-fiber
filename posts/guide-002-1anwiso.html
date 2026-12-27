@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<meta name="robots" content="noindex,follow">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>양자화 과정에서 숨겨진 차원 잘림이 명령 수행 능력을 무너뜨리는 원인과 재현 조건 분석</title>
@@ -16,13 +17,7 @@
     a:hover { text-decoration: underline; }
   </style>
   <meta property="og:url" content="https://hikari-fiber.store/posts/guide-002-1anwiso.html">
-<style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
-nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
-nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="양자화 과정에서 숨겨진 차원 잘림이 명령 수행 능력을 무너뜨리는 원인과 재현 조건 분석">
+  <meta property="og:title" content="양자화 과정에서 숨겨진 차원 잘림이 명령 수행 능력을 무너뜨리는 원인과 재현 조건 분석">
   <meta property="og:description" content="문제 진단 Q4_K_M 에서 특정 히idden 딤이 잘린 순간 Instruction Following 이 무너지는 건 단순한 수치 손실이 아니라 토큰 생성 논리의 붕괴다.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://hikari-fiber.store/assets/interior__about__tokyo-fiber__1024x1024__266ff6bfc9682f66.png">
@@ -31,7 +26,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <body>
   <header>
     <a href="../index.html">← 목록으로 돌아가기</a>
-  </header>
+  <nav><a href="../posts.html">글 목록</a></nav></header>
   <main>
     <h1>양자화 과정에서 숨겨진 차원 잘림이 명령 수행 능력을 무너뜨리는 원인과 재현 조건 분석</h1>
     <article>
@@ -39,11 +34,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <h2>문제 진단<br>Q4_K_M 에서 특정 히idden 딤이 잘린 순간 Instruction Following 이 무너지는 건 단순한 수치 손실이 아니라 토큰 생성 논리의 붕괴다. <code>llama.cpp</code> v0.23.4 에서는 7B 모델의 경우 192 차원 감소 시 <code>instruction_following_score</code> 가 0.85 에서 0.65 로 떨어지는 현상을 발견했다. 이는 양자화 과정에서 Q4_K_M 의 스케일링 팩터가 임계값을 넘으면 attention head 의 게이트 활성화가 비선형적으로 왜곡되기 때문이다. 특히 <code>hidden_dim_truncation</code> 이 발생할 경우 모델의 문맥 이해 능력이 급격히 감소하여 프롬프트 준수율이 떨어진다. 2024 년 초에 발견된 이 버그는 7B 클래스 모델에서 가장 빈번하게 발생했으며, 버전 업데이트 시에도 재현되었다.</h2>
 <h2>실행 단계<br>오픈소스 기여자 관점에서 보면 PR 머지 직전에 발견된 엣지케이스는 GPU 메모리 할당 패턴에 따라 재현 조건이 달랐다. NVIDIA A10G 에서 정상 작동하는 반면, RTX 3060 12GB 가 4096 바이트 구간에서 <code>CUDA_ERROR_MEMORY_ALLOCATION</code></h2>
     </article>
-      <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="guide-001-ork53p.html">← 구글 초고속 광인덱싱으로 검색 노출을 끌어올리는 방법</a>
-      <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="guide-002-1qzq13o.html">구글봇이 신규 페이지를 수십 시간째 외면하는 이유 →</a>
-    </nav>
-    </main>
+  </main>
 </body>
 </html>

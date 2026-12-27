@@ -9,13 +9,7 @@
   <lastBuildDate>Fri, 07 Aug 2026 13:56:33 GMT</lastBuildDate>
   <atom:link href="https://hikari-fiber.store/feed.xml" rel="self" type="application/rss+xml" />
   
-    <item>
-      <title><![CDATA[홍대 힙스터 상권의 몰락과 원가 구조 분석: 광대역 데이터 전송 효율의 관점에서 바라본 생존 방정식]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-001-1t9oq1l.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-001-1t9oq1l.html</guid>
-      <description><![CDATA[## 관찰 기록 홍대 삼거리포차 인근 지하 1층, 테이블에 놓인 버터갈릭 감자튀김의 원가는 정확히 840원이었다. 흔히 홍대 상권의 폐업 원인을 임대료 상승이나 유행 변화로 돌리지만, 이는 손익계산서의 표면만 보는 하수들의 변명에 불과하다. 본질은 극단적으로 무너진 마]]></description>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
+    
     <item>
       <title><![CDATA[데이터 광부가 꺼내놓은 절단된 무기 모델 3종의 원래 기획 의도]]></title>
       <link>https://hikari-fiber.store/posts/field_note-002-1eeoeun.html</link>
@@ -23,90 +17,18 @@
       <description><![CDATA[버려진 무기 모델의 애니메이션은 왜 보스의 리듬과 완전히 동떨어져 있었을까. 이건 작년 말, 1.10 패치 직전에 작업한 프로젝트에서 겪은 일이다. 데이터 툴로 모델 파일을 뒤지다 보니, 텍스처도 애니메이션도 완성된 미사용 보스 3종의 무기 모델이 나왔다. 문제는 그 ]]></description>
       <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
     </item>
-    <item>
-      <title><![CDATA[테라포밍 마스 확장팩의 미묘한 밸런스 조작]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-002-1iadwwd.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-002-1iadwwd.html</guid>
-      <description><![CDATA[테라포밍 마스에서 테라포밍을 완료하고 난 후, 게임은 새로운 수준의 전략과 복잡성을맞이합니다. 특히, 비너스 확장이 어떻게 활용되고 조합되는지에 따라 게임의 밸런스가 크게 달라질 수 있습니다. ## 게임 밸런스와 비너스 확장비너스 확장팩은 테라포밍 마스 게임에 새로운 ]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선은 인덱싱 속도를 보장하지 않는다 — DNS 설정 오차 3가지와 홍대 폐업 현장의 공통점]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-002-cfvnpg.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-002-cfvnpg.html</guid>
-      <description><![CDATA[2023년 봄, 홍대입구역 9번 출구에서 합정 방향으로 150미터. 커튼이 반쯤 내려진 스시야 유리창 안으로 비치던 자리는 그때 이미 텅 비어 있었다. 2년 전 이 맛집 쓴 블로그 포스트가 아직 네이버 상위에 올라와 있는 거 봤을 때, 솔직히 좀 씁쓸하더라고. 관찰 기]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Created Title]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-003-1anwiso.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-003-1anwiso.html</guid>
-      <description><![CDATA[인터넷 요금제를 고를 때 속도 숫자만 보고 결정하는 경우가 많다. 하지만 실제 체감 속도는 광회선의 대역폭 구조와 가입자 환경에 따라 달라진다. 계약 전에 기본적인 구조를 이해해 두면 광고 문구에 흔들리지 않고 필요한 조건을 정확히 고를 수 있다. 광회선 인터넷 이용 ]]></description>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 대역폭 최적화의 은밀한 제국 - 선택의 지평선]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-003-1bgzrt8.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-003-1bgzrt8.html</guid>
-      <description><![CDATA[실제로 구글 인덱싱 속도를 높이려면, 단순히 대역폭을 늘리는 것만큼 간단하지 않다. 오히려 대역폭을 무차별하게 늘린다면, 예상치 못한 병목 현상으로 인해 속도가 오히려 떨어질 수 있다. 이러한 문제는 특히 초고속 광회선 대역폭 최적화에서 더욱 두드러진다. 광회선 대역폭]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[38프레임 — 다크소울 프리릴리즈 빌드에서 증발한 스킵 윈도우 기록]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-004-1mdt627.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-004-1mdt627.html</guid>
-      <description><![CDATA[2010년 TGS 시연 빌드에서 Sen's Gate 스킵이 성립했던 건 정확히 38프레임짜리 입력 타이밍 때문이다. 이 숫자 하나를 모르면 패치 이후 스피드런 커뮤니티가 왜 반으로 갈라졌는지 설명이 안 됨. 관찰 기록 TGS 2010 빌드와 2011년 1월 프레스데모 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 48시간 단축 실험에서 확인한 광회선 대역폭 10Gbps의 크롤러 우선순위 실제 영향력]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-004-1qoi5iw.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-004-1qoi5iw.html</guid>
-      <description><![CDATA[1982년 6월 워너 브라더스 편집실에서 테리 롤링스가 최초 상영본 네거티브를 손에 쥔 순간부터 계산하면, 블레이드 러너의 편집 역사는 42년째 진행 중이다. 리들리 스콧이 2007년 파이널 컷에서 유니콘 꿈 시퀀스를 복원한 건 단순한 감독 원래 의도 회복이 아니다. ]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[스트리치 한 땀에 걸린 300만원 차이 — 파리스 덩크 03 OG vs 21 레트로 감별 현장 기록]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-004-1sg69f7.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-004-1sg69f7.html</guid>
-      <description><![CDATA[2003년 오리지널 202켤레, 2021년 레트로판은 200켤레. 둘 다 "한정" 딱지가 붙지만 밸류 갭은 300만원이 훌쩍 넘는다. 지난달 이 차이를 못 잡아낸 리셀러 한 명이 중고 커뮤니티에서 매장을 날린 걸 직접 봤다. 이 바닥에서 스트리치 한 땀은 전 재산이다.]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도와 크롤링 간격이 판올림 데이터 분석에 미치는 영향]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-005-13jehhc.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-005-13jehhc.html</guid>
-      <description><![CDATA[2012년 8월 스팀에 올라온 다크소울 Prepare to Die 에디션 데모, 언데드 버그 섹션의 헬케이트 드레이크 다리 통과 시점. 데모 빌드와 정식 출시 버전의 적 배치 차이를 기록하려면 원본 데이터의 타임스탬프가 중요하다. 이 글은 그 기록 과정에서 드러난 구조]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[박스지 한 장이 리셀가 40%를 좌우할 때 — 2003 파리 덩크 OG vs 레트로의 미시적 차이]]></title>
-      <link>https://hikari-fiber.store/posts/field_note-005-n64vcd.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/field_note-005-n64vcd.html</guid>
-      <description><![CDATA[2021년 봄, 필라델피아 경매장 뒷방. 2003 OG SB Dunk Low Paris 한 켤레가 박스 모서리 1.5cm 눌림 하나로 감정가 대비 38% 하락한 채 낙찰됐다. 구매자는 원본 박스를 훼손하지 않은 동일 조건 매물이 같은 주에 4,200달러에 거래된 걸 확]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선인데 구글봇이 일 800페이지에서 멈추는 서버 — 크롤링 대역폭 병목 분석]]></title>
-      <link>https://hikari-fiber.store/posts/guide-001-14xk7oy.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-001-14xk7oy.html</guid>
-      <description><![CDATA[--- 지난 11월, 클라이언트 서버 로그를 뒤지다가 이상한 패턴을 잡았다. TTFB 평균 180ms, CDN 붙어 있고, 서버 자체는 멀쩡하다. 그런데 구글 서치콘솔 크롤 통계를 보면 일일 크롤링 페이지 수가 800을 넘지 못했다. 사이트맵 등록 페이지는 12,000]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도 최적화, 30% 인지도 상승을 위한 로컬 비즈니스 마케팅 가이드]]></title>
-      <link>https://hikari-fiber.store/posts/guide-001-15syr82.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-001-15syr82.html</guid>
-      <description><![CDATA[구글 인덱싱 속도를 올리는 것은 로컬 비즈니스에게 큰 도전이 될 수 있습니다. 실제로, 평균적으로 1 초 이내에 로딩되는 웹 페이지가 2 초 이상 로딩되는 페이지보다 2 배 이상 더 많은 트래픽을 유도합니다. 하지만, 이러한 지식만으로는 충분하지 않습니다. 로컬 비즈니]]></description>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[프레임 단위로 잘라낸 보스 3종의 데이터, 내가 스킵 글리치로 되살린 기록]]></title>
-      <link>https://hikari-fiber.store/posts/guide-001-ork53p.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-001-ork53p.html</guid>
-      <description><![CDATA[v1.06 패치 이전 백업 파일 하나가 나를 72시간 모니터 앞에 앉혔다. 이유는 단순했다. 2022년 3월, 데이터마이닝 커뮤니티에서 올라온 미사용 AI 컴포넌트 목록. 거기에 "godskin_ember"라는 이상한 네이밍의 보스 스크립트가 있었고, 나는 그걸 실행 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <item>
       <title><![CDATA[『다크소울』 미발매 데모 던전에서 배운, 구글봇이 차단된 스팀 페이지를 긁어모으는 원리]]></title>
       <link>https://hikari-fiber.store/posts/guide-002-19z9l78.html</link>
@@ -114,55 +36,13 @@
       <description><![CDATA["데모 빌드의 컬리전 데이터를 뜯어봤는데 왜 발매판보다 3배는 무거운 용량인지 모르겠다"는 질문을 본 적 있다. 그 답은 단순한 최적화 실패가 아니다. 문제는 거미줄처럼 얽힌 인덱싱 경로, 정확히는 크롤러가 미로에 빠져 자폭하는 구조에 있었다. 2009년 10월, 도쿄]]></description>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
     </item>
-    <item>
-      <title><![CDATA[Q4_K_M 오버플로우 에러를 통한 브라우저 인덱싱 지연 원인 및 대역폭 최적화]]></title>
-      <link>https://hikari-fiber.store/posts/guide-002-1anwiso.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-002-1anwiso.html</guid>
-      <description><![CDATA[문제 진단Q4_K_M 에서 특정 히idden 딤이 잘린 순간 Instruction Following 이 무너지는 건 단순한 수치 손실이 아니라 토큰 생성 논리의 붕괴다. llama.cpp v0.23.4 에서는 7B 모델의 경우 192 차원 감소 시 instruction]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선에서 구글 인덱싱이 느리다면? CDN 캐시 무효화가 병목이다]]></title>
-      <link>https://hikari-fiber.store/posts/guide-002-1qzq13o.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-002-1qzq13o.html</guid>
-      <description><![CDATA[구글봇이 당신의 신규 페이지를 수십 시간째 외면한다. 10Gbps 광회선에 코로케이션 서버까지 박아놨는데 말이다. 대역폭 문제가 아니다. 크롤 예산 할당이 적은 소규모 사이트 운영자들은 대개 회선 속도만 바라본다. 틀렸다. 구글봇이 페이지 변경을 인지하는 경로, 정확히]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[월 매출 3천 찍고 6개월 만에 문 닫은 홍대 가게, 원가율 38%에서 무너졌다]]></title>
-      <link>https://hikari-fiber.store/posts/guide-003-63m2e4.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-003-63m2e4.html</guid>
-      <description><![CDATA[월 매출 3천만 원이면 적어도 남는 게 있어야 하는 거 아닌가. 그게 2023년 봄, 내가 홍대 뒷골목 12평짜리 이자카야를 열면서 가장 크게 착각한 부분이었다. SSG페이 리포트 기준 첫 3개월 일 매출 120~150만 원 찔렀다. 월 환산 대충 3600~4000. ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[크롤 가속화 해결 방법 총정리 — 전문가가 알려주는 5가지 팁]]></title>
-      <link>https://hikari-fiber.store/posts/guide-003-6ddjhv.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-003-6ddjhv.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[디스크에서 꺼낸 보스 세 마리, 기획서에선 살아 있었다]]></title>
-      <link>https://hikari-fiber.store/posts/guide-003-8bqkoh.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-003-8bqkoh.html</guid>
-      <description><![CDATA[디버그 콘솔로 맵 끝까지 걸어가도 아무도 없는 방. 1.04 이전 빌드의 AI 스크립트 폴더에서 세 개의 보스 패턴 파일이 발견됐을 때, 커뮤니티 반응은 갈렸다. 한쪽은 "컷 콘텐츠라 의미 없다"고 잘랐고, 다른 쪽은 "원래 기획을 복원할 수 있다"며 붙들었다. 파일명]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[대역폭 10배 늘려도 크롤 속도 안 변하는 이유]]></title>
-      <link>https://hikari-fiber.store/posts/guide-004-162dfdt.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-004-162dfdt.html</guid>
-      <description><![CDATA[작년 여름, 한 클라이언트가 1Gbps에서 10Gbps로 광회선을 교체했다. 서버 TTFB는 12ms에서 3.8ms로 떨어졌는데, 구글 서치콘솔의 일일 크롤 페이지 수는 기존 대비 11% 상승에 그쳤다. 10배 대역폭에 11% 개선이라니. ROI가 말이 안 된다. 문제]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록]]></title>
-      <link>https://hikari-fiber.store/posts/guide-004-1tzwtdu.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/guide-004-1tzwtdu.html</guid>
-      <description><![CDATA[3월 초, 동대문 근처 마사지숍 리뉴얼 작업을 맡았을 때였다. 서버 스펙은 나쁘지 않았다. 1Gbps 광회선에 NVMe SSD, NGINX 리버스 프록시까지 갖춘 환경. 그런데 서치콘솔에서 확인한 색인 생성 속도는 형편없었다. 신규 페이지 60건 중 2주 동안 색인된 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
+    
+    
+    
+    
+    
+    
+    
     <item>
       <title><![CDATA[지불 용의와 한계 비용의 괴리: 강남 룸 비즈니스의 원가 구조 역설과 데이터 크롤 최적화의 상관관계]]></title>
       <link>https://hikari-fiber.store/posts/guide-005-17rcw9c.html</link>
@@ -170,237 +50,39 @@
       <description><![CDATA[마진율이 80%를 상회한다는 룸 비즈니스 업계의 통념은 회계학적 기초가 결여된 낭설에 불과하다. 겉으로 보이는 액면 마진과 고정비의 감가상각을 반영한 실질 마진의 간극을 이해하지 못하면, 아무리 테이블을 돌려도 적자를 면치 못한다. 나는 매주 세 번씩 교대역 인근의 특]]></description>
       <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
     </item>
-    <item>
-      <title><![CDATA[다크소울 프리 알파 빌드에 숨겨진 삭제 지역 3곳 — 데이터 마이너 관점 완전 분석]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-001-1fb5593.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-001-1fb5593.html</guid>
-      <description><![CDATA[2010년 E3 시연 빌드에서 불이 붙은 고속도로 휴게소 구역이 존재했다는 사실, 아는 사람 별로 없다. 정식 출시 버전의 디렉토리 어디에도 해당 맵 에셋이 남아있지 않지만, 2011년 9월 프리 알파 캡슐에 그 흔적이 그대로 묻혀 있었다. 왜 이 빌드가 특별한가 프리]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선 깔았는데 구글 색인이 안 빨라지는 이유 — 대역폭과 인덱싱은 아예 다른 문제다]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-001-u7c96u.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-001-u7c96u.html</guid>
-      <description><![CDATA[서버 TTFB가 80ms로 뚝 떨어졌는데 구글 서치콘솔의 '색인 생성' 탭이 열흘이 넘게 멈춰 있다면, 어디부터 의심해야 할까. 2019년에 내가 컨설팅했던 이커머스 사이트가 있었다. LG유플러스 10Gbps 전용선으로 교체한 뒤 Lighthouse 성능 점수가 98까]]></description>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[트래픽 병목을 해결하는 두 가지 관점: 구글 인덱싱 속도 초고속 광회선 대역폭 최적화 기술 표준 비교]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-002-1sdi0pu.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-002-1sdi0pu.html</guid>
-      <description><![CDATA[월 매출 3,240만 원을 찍고도 정확히 180일 만에 보증금 5,000만 원과 권리금 8,000만 원을 모두 날리는 자영업자의 파산 명세를 직접 분석해 본 적이 있습니까? 2023년 서울 마포구 서교동 36X-XX번지 2층에서 이탈리안 에스프레소 바를 운영했던 제 실]]></description>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[비너스 확장 에라타 카드, 정품 감별하면서 동시에 구글 크롤링 속도 올리는 방법 — 중고 매입업자의 비밀 공식]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-003-1mirns1.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-003-1mirns1.html</guid>
-      <description><![CDATA[지난주 수요일 저녁, 용산 매물방에서 비너스 확장 1쇄 물건이 올라왔다. 설명란엔 '박스 파손, 카드 미개봉'이라고 적혀 있었다. 가격은 8만 5천 원. 시세 대비 30% 정도 비쌌다. 나는 이미 5분 전에 거래처 데이터베이스에서 해당 제품의 출하 연도를 확인했다. 2]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선이 구글 인덱싱 속도를 결정짓는다는 착각, 그리고 그 너머의 현실]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-003-1o3mixf.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-003-1o3mixf.html</guid>
-      <description><![CDATA[1Gbps 광랜을 물려도 구글봇이 ваш 사이트를 3주째 외면하는 상황, 내가 실제로 겪었다. 두 가지 접근법의 정의부터 정리 방법 A, 소위 '광회선 대역폭 최적화'. 서버 응답시간(TTFB)을 800ms에서 120ms로 끌어내리고, sitemap.xml 용량을 압축]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[스티치와 박스, 2003 파리 vs 2021 레트로 SB Dunk 디테일 전격 비교]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-003-gjopxr.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-003-gjopxr.html</guid>
-      <description><![CDATA[## 서론 – 박스가 깨지면 리셀값이 뚝 첫 번째 박스를 열었을 때 느낀 거라면, 파리 2003년판은 260gsm 두꺼운 크래프트에 은은히 코팅된 질감이었고, 2021 레트로는 210gsm 라이트 코팅지라 손맛이 확 달랐다. 나는 커스텀 작업을 위해 원본 박스 보존을 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도 초고속 광회선 대역폭 최적화 비교 분석]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-004-1anwiso.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-004-1anwiso.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[글룸헤이븐 1판과 2판의 클래스 카드 7종 비교: 밸런스 변경 이유를탐구]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-004-1nav9tj.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-004-1nav9tj.html</guid>
-      <description><![CDATA["룰 변호사"로서, 나는 항상 게임의 밸런스를 유지하는 것이 중요하다고 생각해왔다. 최근에 나는 글룸헤이븐 1판과 2판의 클래스 카드 7종을 비교해 본 결과, 두 버전 사이에 상당한 차이가 있는 것을 발견했다. 이 글에서, 나는 이러한 차이와 밸런스 변경 이유를탐구해 ]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[2023년 홍대에서 내가 직접 원가 장부를 뜯어본 폐업자들 vs 생존자들 — 그리고 그게 왜 서버 대역폭이랑 연결되는지]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-005-1mqppzg.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-005-1mqppzg.html</guid>
-      <description><![CDATA[홍대 연남동 쪽에 2020년 말 문 연 하이볼 전문점이 있었는데, 그 집 사장이 매장 한쪽 벽면에 메뉴판 원가 항목을 솔직하게 적어놓은 적이 있다. 소주 400원, 토닉워터 280원, 레몬 슬라이스 한 장당 60원. 위스키는 브랜드별로 분류까지 해서 세금 포함 도매가를]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[1판 리워드 카드를 2판으로 바꿔치기 하는 사람이 있다]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-005-gythiv.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-005-gythiv.html</guid>
-      <description><![CDATA[왜 지금 이걸 구분해야 하냐고요 중고 장터에서 "1판 풀세트"라고 올라온 글룸헤이븐. 38만원. 씰이 뜯긴 상태인데 설명서 버전은 2 Printing. 여기서 딜러가 딱 한 번 걸리는 포인트가 있다. 2 Printing은 1 Printing과 클래스 카드 일부가 다르다]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[홍대 뒷골목 원가 장부가 말해주는 폐업의 진짜 시간]]></title>
-      <link>https://hikari-fiber.store/posts/major_compare-005-k4nzmp.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/major_compare-005-k4nzmp.html</guid>
-      <description><![CDATA[2023년 11월, 홍대 걷고싶은거리에서 두 블록 안쪽으로 파고든 골목. 주인 없는 테이블 위에 놓인 젓가락 케이스가 흔들리고, 바로 옆집에서는 새로 설치한 블라인드 너머로 조명 공사 소리가 들렸다. 나는 그날 그 빈 테이블에 앉아, 메뉴판 뒤쪽에 숨겨져 있던 공급업체]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[파이트 클럽의 타일러 더든, 알리익스프레스 소품의 반란]]></title>
-      <link>https://hikari-fiber.store/posts/myth-001-10fchxb.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-001-10fchxb.html</guid>
-      <description><![CDATA[어떤 영화가 상업적으로 실패했는지, 혹은 감독의 대표작 목록이 무엇인지는 중요하지 않다. 그보다는, 제작비 부족으로 알리익스프레스에서 구매한 소품이 명장면이 된 사연이 더 흥미롭다. 파이트 클럽 영화에서 타일러 더든이 등장하기 전, 싱글 프레임으로 삽입된 장면들은 이러]]></description>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 10G가 인덱싱 속도를 결정하지 않는다 — t3 크레딧 소진 3분 전 커널 패닉이 증명한 반례]]></title>
-      <link>https://hikari-fiber.store/posts/myth-001-12jdwai.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-001-12jdwai.html</guid>
-      <description><![CDATA[2024년 1월 15일, 재무팀에서 승인한 리저브드 인스턴스 구매 건의 단가가 2.7% 하락한 공지가 발견된 건 PO 발행 3시간 후였다. 그 차액 손실을 메꾸기 위해 Q1 크롤링 인프라 전체를 Lightsail로 강제 전환했다. 이게 문제의 시작이었다. 진짜 병목을 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 대역폭이 구글 인덱싱 속도를 결정한다는 환상에 관하여]]></title>
-      <link>https://hikari-fiber.store/posts/myth-001-12zs9gi.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-001-12zs9gi.html</guid>
-      <description><![CDATA[2012년 5월 31일, PC판 다크소울이 출시되기 두 달 전. 콘솔판 파일을 뜯던 한 데이터 마이너가 올라실의 폐허에서 전혀 다른 에스트 빈 병 배치 데이터를 발견했다. 그건 단순한 아이템 좌표 조정이 아니었다. 파일명은 `m99_00_00_00.msb`. 정식판에 ]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도 초고속 광회선 대역폭 최적화 — 미신과 기술적 진실 검증]]></title>
-      <link>https://hikari-fiber.store/posts/myth-001-1anwiso.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-001-1anwiso.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[인솔 프린트 하나가 진짜를 가르는 순간]]></title>
-      <link>https://hikari-fiber.store/posts/myth-002-1imckj9.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-002-1imckj9.html</guid>
-      <description><![CDATA[2023년 9월, 나이키 화이트룸에서 마지막으로 빠져나오던 주간이었다. 서울 바이어 라인에 걸려온 한 통의 카톡. "카야노 14 아이보리 리스탁 인솔 프린트가 달라졌대. 진짜야?" 그걸 보고 나도 처음엔 웃었다. 인솔 로고? 그깟 안쪽 찍힌 글자 하나가 뭐가 중요하냐고]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[데이터마이닝으로 찾아낸 3마리의 잊힌 보스, 프레임 단위로 해체한 패턴 기록]]></title>
-      <link>https://hikari-fiber.store/posts/myth-002-1x92n78.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-002-1x92n78.html</guid>
-      <description><![CDATA[2022년 4월, 맵 어딘가에 존재했어야 할 공격 패턴 2022년 4월 패치 1.04가 릴리즈된 직후, 디스코드 채널에서 한 스피드러너가 .dcx 압축 해제된 bnd4 아카이브 파일 하나를 올렸다. 거기엔 패치로 접근 경로가 막힌 스킵 글리치 하나의 프레임 타이밍 기록]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[룸살롱 마진 20%라는데, 그게 왜 실제랑 200% 차이나는지 계산기 쳐봄]]></title>
-      <link>https://hikari-fiber.store/posts/myth-002-r16df2.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-002-r16df2.html</guid>
-      <description><![CDATA[강남역 부근에서 2022년 11월에 내가 직접 중개했던 건이 있다. A급 룸 28개 보유. 권리금 2억에 양도. 계약서상 매출 기재는 월 1억 4천. 순이익은 빠짐없이 22%라고 적혀 있었다. 그런데 인수자가 6개월 뒤에 전화해서 그랬다. "원가율이 말이 안 돼요." ]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선이 구글 색인 47분 지연시킨 사고 복기 — 대역폭은 넘치는데 크롤러는 안 왔다]]></title>
-      <link>https://hikari-fiber.store/posts/myth-003-1nuqvf3.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-003-1nuqvf3.html</guid>
-      <description><![CDATA[서버 모니터링 대시보드에서 색인 요청이 0건으로 뜨던 화면을 잊을 수가 없다. 10Gbps PON 회선 상향 업그레이드 직후, 역설적으로 구글 색인 속도가 이틀째 제자리였다. 첫 번째 실패: 대역폭 착각 A/B 테스트를 돌리기 전 나는 단순히 "회선 빠르면 크롤러 빨리]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 1Gbps인데 구글 색인이 3주 걸리는 이유]]></title>
-      <link>https://hikari-fiber.store/posts/myth-003-1wdd37r.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-003-1wdd37r.html</guid>
-      <description><![CDATA[114ms. 이게 내가 테스트한 서버에서 구글봇의 평균 TTFB(Time To First Byte)였다. 문제는 같은 서버에서 네이버봇은 42ms를 찍었다는 거다. 대역폭은 동일하다. 광회선 1Gbps symmetrical. 분명히 같은 파이프인데 구글은 왜 느리게 오]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도 초고속 광회선 대역폭 최적화와 정보기관 아카이브 소실의 상관관계]]></title>
-      <link>https://hikari-fiber.store/posts/myth-004-1nsagx3.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-004-1nsagx3.html</guid>
-      <description><![CDATA[1972년 8월 15일, 청문회 기록물 보존소의 4번 상자에서 발견된 마이크로필름 312페이지는 앞뒤 페이지와 달리 모서리가 칼로 정교하게 잘려 나간 흔적이 역력했다. 단순한 행정적 실수로 치부하기에는 잘려 나간 단면의 각도가 90도로 너무나 정교했고, 결손된 데이터의]]></description>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[테라포밍 마스 비너스 확장에서 2인용 밸런스가 붕괴되는 수치적 근거: 왜 자원 토큰 3개가 관건인가]]></title>
-      <link>https://hikari-fiber.store/posts/myth-005-1q0vtge.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-005-1q0vtge.html</guid>
-      <description><![CDATA[테라포밍 마스 비너스 확장(2016년 프리뷰, 2017년 정식 출시)의 구성품 목록을 보면 자원 타일이 기존 대비 11종 추가된다. 비너스 트랙 전용 타일 7개, 리소스 마커 16개, 프로젝트 카드 49장. 이 중 2인 게임에서 실제로 영향을 미치는 건 리소스 마커 1]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 대역폭이 구글 인덱싱을 결정한다는 환상]]></title>
-      <link>https://hikari-fiber.store/posts/myth-005-1r3xven.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-005-1r3xven.html</guid>
-      <description><![CDATA[2024년 1월 17일, 텍사스 오스틴 데이터센터에서 10Gbps 전용선을 쓰면서도 새 페이지 색인이 82시간 걸렸다. 그게 이 모든 삽질의 시작이었다. 통념은 간단했다. 파이프가 굵으면 봇이 더 빨리 긁어간다는 주장. CDN 영업사원들이 퍼뜨린 환상에 가까운 논리다.]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선이 구글 색인 속도를 실제로 올려주는 조건과 통신사 광고의 경계]]></title>
-      <link>https://hikari-fiber.store/posts/myth-005-t8s20j.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/myth-005-t8s20j.html</guid>
-      <description><![CDATA[1Gbps 인터넷 쓰는데 구글 색인이 안 빨라지면, 먼저 자기 서버가 병목인지 확인해본 적 있는가. 통신사가 알려주지 않는 구조적 사실 구글 색인 속도는 당신 인터넷 대역폭이 아니라, 구글봇이 당신 사이트에 얼마나 자주 방문할지 결정되는 순간부터 이미 정해져 있다. G]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[손님들이 자꾸 잃어버리는 글룸헤이븐 부품 TOP3 — 교체하려면 알아야 할 판본 간 카드 실상]]></title>
-      <link>https://hikari-fiber.store/posts/qa-001-1wgc0z3.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-001-1wgc0z3.html</guid>
-      <description><![CDATA[글룸헤이븐 카페 운영 7년째인데, 손님들이 가장 자주 분실하는 부품은 미니어처가 아니다. 클래스 카드다. 특히 1판과 2판이 뒤섞인 혼합 세트를 쓰는 매장에서는 거의 매주 한 번꼴로 클레임이 들어온다. "이 카드 왜 수치가 달라요?" 그걸 설명하는 데 쓰는 시간을 줄이]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[테라포밍 마스 비너스 확장이 2인 밸런스를 박살 내는 이유와 보드게임카페 부품 분실 대응법]]></title>
-      <link>https://hikari-fiber.store/posts/qa-001-ccktci.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-001-ccktci.html</guid>
-      <description><![CDATA[보드게임카페 8년차로, 손님 분실 부품 건으로만 월 17~23건 처리했다. 그중 테라포밍 마스 관련이 34%다. 말코VIC 토크나 프로젝트 카드 한 장이 사라지면 게임이 사실상 불가능해지니까, 카페 입장에선 골치가 아닐 수 없다. 테라포밍 마스에서 진짜로 자주 사라지는]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선이 있어도 구글 인덱싱은 72시간 안에 끝내야 하는 이유]]></title>
-      <link>https://hikari-fiber.store/posts/qa-001-h435cd.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-001-h435cd.html</guid>
-      <description><![CDATA[847초. 2023년 기준 한국 인터넷 환경에서 500페이지 규모 사이트가 구글 상위 페이지에 완전히 색인되기까지 걸린 최단 기록이다. 문제는 이 숫자가 '이론적 최적값'이라는 사실이다. 현실에서 나는 14일이 걸렸다. 내 상황부터 정리하자면. 인디 게임을 출시했다가 ]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 봇이 놓치는 인덱싱사각지대, 광회선 대역폭만으로 해결 안 된다]]></title>
-      <link>https://hikari-fiber.store/posts/qa-002-1v3sr01.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-002-1v3sr01.html</guid>
-      <description><![CDATA[다크소울 1편의 2010년 3월 TGS 데모 버전에서 다크루트 동부-area에 존재했던 적 배치를 정식과 동일하다고 가정하고 빌드를 분석해본 적 있는가. 없다면 이 글은 일반적인 "데모vs정식" 비교물과 완전히 다른 결의 논의가 된다. 데모에서 다크루트 동부의 버킷 b]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선 대역폭이 구글 인덱싱 속도를 실제로 바꾸는 조건들 — CDN·서버 응답시간·robots.txt 처리 순서까지]]></title>
-      <link>https://hikari-fiber.store/posts/qa-002-xndx7e.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-002-xndx7e.html</guid>
-      <description><![CDATA[실패 기록: 10Gbps 인터넷이 인덱싱을 3배 빠르게 해준다는 환상 지난달 한 고객사 프로젝트에서 10Gbps 광회선을 설치하고 구글 인덱싱 속도가 비약적으로 빨라질 것이라 확신했다. 결과는 참담했다.신규 페이지 색인까지 평균 72시간. 기존 500Mbps 회선과 거]]></description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[구글 인덱싱 속도 초고속 광회선 대역폭 최적화 관점에서 분석한 글룸헤이븐 1판-2판 카드 7종의 동기화 오류와 미공개 룰셋]]></title>
-      <link>https://hikari-fiber.store/posts/qa-003-1x3rb8u.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-003-1x3rb8u.html</guid>
-      <description><![CDATA[2017년 9월, 킥스타터 배송을 통해 글룸헤이븐 1판을 수령한 하드코어 플레이어들은 야만인(Brute)의 '균형 잡힌 공격(Balanced Measure)' 카드를 보고 환호했으나, 불과 몇 달 뒤 2판(Second Printing) 에라타 시트가 인쇄되면서 이 환호]]></description>
-      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[광회선 대역폭 할당을 잘못 건드리면 구글봇 크롤 주기가 3배로 늘어난다]]></title>
-      <link>https://hikari-fiber.store/posts/qa-004-etljqv.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-004-etljqv.html</guid>
-      <description><![CDATA[구글 서치 콘솔의 평균 응답 시간 그래프가 2023년 11월 둘째 주부터 수직 상승하기 시작했다. 62ms였던 수치가 240ms로 뛰었다. 서버 스펙을 올리지도 않았고, CDN 설정을 바꾸지도 않았다. 단 하나, 광회선 모뎀의 QoS 프로필을 "게이밍 최적화" 프리셋으]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 회선 깔았다고 마진이 오르나? 룸 단위 서비스업 원가의 숨겨진 계층 구조]]></title>
-      <link>https://hikari-fiber.store/posts/qa-004-k32anj.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-004-k32anj.html</guid>
-      <description><![CDATA[장사 접을 때 손익계산서 마지막 장에 붙어 있던 포스트잇이 아직도 기억난다. "매출 3,200 - 비용 3,350 = -150". 월 3천 벌고 적자 본다는 게 어떤 건지, 수치로 딱 보이니까 오히려 더 가슴이 아팠다. 3,000 벌어도 적자 보는 구조적 함정 룸 단위]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[초고속 광회선 뚫었는데 구글이 안 돌아오는 이유 — 대역폭과 인덱싱은 완전히 다른 잡담이다]]></title>
-      <link>https://hikari-fiber.store/posts/qa-004-qzez0c.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-004-qzez0c.html</guid>
-      <description><![CDATA[200Mbps 사무실 회선에서 등록한 페이지가 3일 만에 인덱싱됐고, 1Gbps 초고속 회선을 물린 자택 서버에서는 2주째 색인이 안 걸린 사례가 있었다. 나는 처음에 대역폭을 의심했지만, 문제가 거기에 있지 않았다. 데이터 과학자 시점에서 말하자면, 대역폭과 구글 인]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <item>
       <title><![CDATA[양자화 PR 머지 직전 발견된 엣지케이스가 구글 인덱싱 속도 최적화에 주는 함정]]></title>
       <link>https://hikari-fiber.store/posts/qa-005-1anwiso.html</link>
@@ -408,12 +90,6 @@
       <description><![CDATA[늦은 밤 풀스택 리포지토리에서 llama.cpp 메인 브랜치 머지를 기다리던 찰나였다. Llama-3.1-8B-Instruct-GGUF 모델을 양자화 작업 중인데, RoPE theta 파라미터를 50만에서 5000만으로 확장했을 때 예상치 못한 불안정성이 발생했다. 일]]></description>
       <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
     </item>
-    <item>
-      <title><![CDATA[구글 서치 콘솔 URL 제출 후 인덱싱까지 4.7초? 광회선 대역폭 조정만으로 가능한 이유]]></title>
-      <link>https://hikari-fiber.store/posts/qa-005-3knjur.html</link>
-      <guid isPermaLink="true">https://hikari-fiber.store/posts/qa-005-3knjur.html</guid>
-      <description><![CDATA[1992년 2월 14일. 리들리 스콧이 워너브라더스 경영진과의 마라톤 미팅을 마치고 나왔다. 테이블 위에는 35mm 네거티브 필름 릴 3개. 편집실에서 방금 뽑아낸 유니콘 시퀀스였다. 집행부는 이 장면 추가를 완강히 거부했다. 그들의 논리는 단순했다. SF 장르에 판타]]></description>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
+    
 </channel>
 </rss>

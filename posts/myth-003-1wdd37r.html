@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<meta name="robots" content="noindex,follow">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>광회선 1Gbps인데 구글 색인이 3주 걸리는 이유</title>
@@ -16,13 +17,7 @@
     a:hover { text-decoration: underline; }
   </style>
   <meta property="og:url" content="https://hikari-fiber.store/posts/myth-003-1wdd37r.html">
-<style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
-nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
-nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="광회선 1Gbps인데 구글 색인이 3주 걸리는 이유">
+  <meta property="og:title" content="광회선 1Gbps인데 구글 색인이 3주 걸리는 이유">
   <meta property="og:description" content="1Gbps 광회선 환경에서도 구글 색인 반영이 지연되는 원인을 BGP 라우팅, DNS 해석, TCP 설정 관점에서 점검하고, 실제 크롤 수집과 색인 판단의 차이를 명확히 정리합니다.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://hikari-fiber.store/assets/interior__about__tokyo-fiber__1024x1024__266ff6bfc9682f66.png">
@@ -31,7 +26,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <body>
   <header>
     <a href="../index.html">← 목록으로 돌아가기</a>
-  </header>
+  <nav><a href="../posts.html">글 목록</a></nav></header>
   <main>
     <h1>광회선 1Gbps인데 구글 색인이 3주 걸리는 이유</h1>
     <article><p>114ms. 이게 내가 테스트한 서버에서 구글봇의 평균 TTFB(Time To First Byte)였다. 문제는 같은 서버에서 네이버봇은 42ms를 찍었다는 거다. 대역폭은 동일했다. 광회선 1Gbps symmetrical. 분명히 같은 파이프인데 왜 구글봇의 응답 수치가 다르게 관찰되는가.</p>
@@ -47,11 +42,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <p>단, 특정 TCP 설정이나 윈도우 처방을 모든 OS 및 서버 환경에 일률적으로 적용할 수는 없다. 또한 네트워크 튜닝이 크롤링 수집 조건 개선에 도움을 줄 수는 있으나, 색인 시작 일수를 며칠씩 단축시킨다고 보장하거나 구글 색인 알고리즘을 확정적으로 제어하는 것은 아니다.</p>
 <p>과거 2024년 초에 진행했던 이커머스 사이트(SK 1Gbps, AWS ap-northeast-2) 개선 사례에서 DNS 및 TCP 설정을 조정한 뒤 개별 관찰 기록상 색인 반영 주기가 짧아졌던 경험이 있다. 이는 특정 조건하의 개별 관찰 사례일 뿐, 모든 사이트에 동일하게 적용되는 절대적 기준은 아니다.</p>
 <p>이러한 인프라 점검 원칙은 온·오프라인을 막론하고 웹 서비스를 운영하는 모든 업종에 적용해볼 수 있다. 예컨대 <a href="https://mr-footmassage.com/" target="_blank" rel="noopener noreferrer">동대문 풋쌤 마사지 테라피</a>처럼 서울 중구 을지로 및 동대문 역사문화공원역 인근에서 발·전신·아로마 테라피 서비스를 제공하는 풋쌤 동대문점 매장 사이트도 오프라인 방문 및 전화 예약을 안내하는 중요 채널이므로, 쾌적한 서버 응답과 크롤링 환경 조성을 고민하는 맥락은 동일하다.</p></article>
-      <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="myth-003-1nuqvf3.html">← 초고속 광회선이 구글 색인 47분 지연시킨 사고 복기 — 대역폭은 넘치는데 크롤러는 안 왔다</a>
-      <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="myth-004-1nsagx3.html">1972년 의회 청문회에서 누락된 서브프로젝트에 대한 분석 →</a>
-    </nav>
-    </main>
+  </main>
 </body>
 </html>

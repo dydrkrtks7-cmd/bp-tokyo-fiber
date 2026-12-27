@@ -1,56 +1,8 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>구글 초고속 광인덱싱으로 검색 노출을 끌어올리는 방법</title>
-<meta name="description" content="구글 검색 결과에 새 페이지가 반영되기까지 걸리는 시간을 줄이려면 크롤링과 인덱싱 구간의 병목을 없애야 합니다.">
-  <link rel="canonical" href="https://hikari-fiber.store/posts/guide-001-ork53p.html">
-  <style>
-    body { font-family: sans-serif; line-height: 1.8; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-    h1 { font-family: serif; color: #111; margin-bottom: 0.5em; }
-    h2 { font-size: 1.4em; margin: 1.5em 0 0.5em; color: #222; }
-    h3 { font-size: 1.15em; margin: 1.2em 0 0.4em; color: #444; }
-    p { margin: 0 0 1em; }
-    a { color: #3182ce; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-  </style>
-  <meta property="og:url" content="https://hikari-fiber.store/posts/guide-001-ork53p.html">
-<style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
-nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
-nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="구글 초고속 광인덱싱으로 검색 노출을 끌어올리는 방법">
-  <meta property="og:description" content="구글 검색 결과에 새 페이지가 반영되기까지 걸리는 시간을 줄이려면 크롤링과 인덱싱 구간의 병목을 없애야 합니다.">
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>글 통합 | 구글 색인 요청 전, 어떤 주소를 제출할까요?</title>
+<meta name="description" content="이전에 읽으신 내용은 다음 글에서 이어서 보실 수 있습니다. 구글 색인 요청 전, 어떤 주소를 제출할까요?"><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://hikari-fiber.store/posts/guide-002-19z9l78.html"><meta http-equiv="refresh" content="0; url=https://hikari-fiber.store/posts/guide-002-19z9l78.html">  <meta property="og:url" content="https://hikari-fiber.store/posts/guide-002-19z9l78.html">
+  <meta property="og:title" content="글 통합 | 구글 색인 요청 전, 어떤 주소를 제출할까요?">
+  <meta property="og:description" content="이전에 읽으신 내용은 다음 글에서 이어서 보실 수 있습니다. 구글 색인 요청 전, 어떤 주소를 제출할까요?">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://hikari-fiber.store/assets/interior__about__tokyo-fiber__1024x1024__266ff6bfc9682f66.png">
   <meta name="twitter:card" content="summary_large_image">
-</head>
-<body>
-  <header>
-    <a href="../index.html">← 목록으로 돌아가기</a>
-  </header>
-  <main>
-
-<h1>구글 초고속 광인덱싱으로 검색 노출을 끌어올리는 방법</h1>
-<article>
-<h2>광인덱싱이란 무엇인가</h2><p>구글 검색 결과에 새 페이지가 반영되기까지 걸리는 시간을 줄이려면 크롤링과 인덱싱 구간의 병목을 없애야 합니다. 페이지가 빠르게 발견되고, 콘텐츠 본문이 깔끔하게 파싱되며, 정적 렌더링 결과까지 안정적으로 전달되는 환경이 갖춰지면 구글봇은 짧은 시간 안에 사이트를 다시 방문하고 색인에 포함시킵니다. 이런 일련의 과정을 업계에서는 '광인덱싱'이라 부르며, 단순 속도 경쟁이 아니라 검색엔진이 콘텐츠를 신뢰할 수 있게 만드는 작업에 가깝습니다.</p>
-
-<h2>사이트 구조부터 점검합니다</h2><p>인덱싱 속도는 서버 응답 시간, 내부 링크 설계, 사이트맵 구성에 크게 좌우됩니다. 페이지 간 연결이 끊겨 있거나 robots.txt가 일부 영역을 차단하면 봇이 콘텐츠에 도달하지 못해 지연이 생깁니다. URL 패턴을 일관되게 유지하고, 중복 페이지에는 canonical 태그를 적용해 봇이 한 번의 크롤로 핵심 페이지를 정리하도록 돕는 것이 효율적입니다. 또한 핵심 콘텐츠가 자바스크립트 뒤에 숨어 있지 않도록 서버 사이드 렌더링 상태를 점검하는 것 역시 핵심입니다.</p>
-
-<h2>콘텐츠 품질이 속도를 만듭니다</h2><p>얇은 글, 자동 생성된 본문, 의미 없는 키워드 반복은 크롤 예산을 소모하면서도 검색 노출에는 도움이 되지 않습니다. 페이지마다 주제를 명확히 정리하고, 구조화된 데이터로 글의 의미를 보조 설명하면 봇이 페이지 성격을 빠르게 파악합니다. 이미지에는 대체 텍스트를 채워 시각 자료까지 함께 인덱싱되도록 하며, 페이지 로딩 속도를 좌우하는 자원 용량도 가능한 줄여야 합니다.</p>
-
-<h2>외부 자원과 내부 연결 관리</h2><p>외부 링크는 페이지 신뢰 신호로 작용하지만, 품질이 낮은 사이트로 향하면 부정적인 영향을 줄 수 있습니다. 정기적으로 외부 연결 상태를 점검하고 끊긴 링크를 바로 정리하는 습관이 필요합니다. 내부에서는 관련 글끼리 묶는 토픽 클러스터를 만들어 주제별 권위를 강화하고, <a href="https://ghostvessel.space/">로컬 AI 아바타</a> 같은 신뢰 가능한 자원을 함께 안내해 사용자에게 더 풍부한 탐색 경험을 제공할 수 있습니다.</p>
-
-<h2>지속적인 모니터링과 개선</h2><p>구글 서치콘솔에서 페이지별 크롤 통계와 색인 상태를 주기적으로 확인하고, 새로 발행된 글이 24시간 안에 색인 요청 단계에 진입하는지 살펴봐야 합니다. 색인 지연이 반복된다면 서버 로그를 점검해 봇 접근을 막는 요소가 없는지 확인하고, 페이지 속도와 코드 경량화를 함께 조정하는 것이 좋습니다. 결국 광인덱싱은 한 번의 작업이 아니라 측정과 개선을 반복하는 운영 과정이며, 꾸준히 관리할수록 검색 노출의 안정성이 높아집니다.</p>
-</article>
-    <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="guide-001-15syr82.html">← 구글 인덱싱 속도 최적화, 30% 인지도 상승을 위한 로컬 비즈니스 마케팅 가이드</a>
-      <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="guide-002-1anwiso.html">양자화 과정에서 숨겨진 차원 잘림이 명령 수행 능력을 무너뜨리는 원인과 재현 조건 분석 →</a>
-    </nav>
-    </main>
-</body>
-</html>
+</head><body><main><h1>글을 한곳에 모았습니다</h1><p>이전에 읽으신 내용은 다음 글에서 이어서 보실 수 있습니다.</p><p><a href="https://hikari-fiber.store/posts/guide-002-19z9l78.html">구글 색인 요청 전, 어떤 주소를 제출할까요?</a></p><nav><a href="../posts.html">글 목록</a></nav></main></body></html>

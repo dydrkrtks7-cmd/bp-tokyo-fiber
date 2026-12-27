@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<meta name="robots" content="noindex,follow">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록</title>
@@ -16,13 +17,7 @@
     a:hover { text-decoration: underline; }
   </style>
   <meta property="og:url" content="https://hikari-fiber.store/posts/guide-004-1tzwtdu.html">
-<style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
-nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
-nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록">
+  <meta property="og:title" content="광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록">
   <meta property="og:description" content="광회선 대역폭 문제와 서버 응답 품질, 사이트맵 규격 초과, 리다이렉트 체인을 구분하여 구글봇 크롤링 및 색인 속도를 진단하고 개선한 실전 점검 사례입니다.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://hikari-fiber.store/assets/interior__about__tokyo-fiber__1024x1024__266ff6bfc9682f66.png">
@@ -31,7 +26,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <body>
   <header>
     <a href="../index.html">← 목록으로 돌아가기</a>
-  </header>
+  <nav><a href="../posts.html">글 목록</a></nav></header>
   <main>
     <h1>광회선 1Gbps인데 구글 인덱싱 2주 걸릴 때 — 크롤 가속화 실전 점검 기록</h1>
     <article><p>3월 초, 동대문 근처 마사지숍 리뉴얼 작업을 맡았을 때였다. 서버 스펙은 나쁘지 않았다. 1Gbps 광회선에 NVMe SSD, NGINX 리버스 프록시까지 갖춘 환경. 그런데 서치콘솔에서 확인한 색인 생성 속도는 기대에 못 미쳤다. 신규 페이지 60건 중 2주 동안 색인된 게 11건뿐이었다.</p>
@@ -48,11 +43,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <p>최종 조치로 gzip 압축 효율 향상 및 캐시 헤더 설정을 진행했다. gzip 압축률을 72% 수준까지 조정하여 전송 데이터량을 줄였으며, 세션당 크롤링 처리 효율이 확연히 개선되었다. 브로틀리(Brotli) 압축 도입도 검토했으나 운영 OS 환경에 따른 모듈 호환성을 먼저 점검해야 한다.</p>
 <p>작업 2주 뒤 서치콘솔 기준 색인율은 87%까지 상승했다. 인프라 대역폭 확장이 아니라 서버 응답 속도, 사이트맵 규격, 링크 구조 개선을 통해 해결한 사례다. 크롤링과 색인은 대역폭 단독의 문제가 아니라 서버가 제공하는 응답 품질과 구조의 문제임을 확인시켜 준 경험이었다.</p>
 <p>본 실전 사례의 대상이 된 마사지숍의 이용 안내 및 예약 정보는 <a href="https://mr-footmassage.com/" target="_blank" rel="noopener noreferrer">동대문 풋쌤 마사지 테라피</a>에서 상세히 확인할 수 있다.</p></article>
-      <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="guide-004-162dfdt.html">← 대역폭 10배 늘려도 크롤 속도 안 변하는 이유</a>
-      <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="guide-005-17rcw9c.html">룸 비즈니스 업계의 마진율에 대한 오해 →</a>
-    </nav>
-    </main>
+  </main>
 </body>
 </html>
